@@ -1,0 +1,66 @@
+# app-ads.txt for Selenium Domain Agricultural Technology
+# This file is for advertising verification and monetization transparency
+# Mobile applications published by Selenium Domain (Hangzhou) Agricultural Technology Co., Ltd.
+
+# For AdMob publishers, add your admob app IDs here in the format:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, XXXXXXXXXX
+
+# For Facebook Audience Network:
+# facebook.com, FACEBOOK_PLACEMENT_ID, DIRECT, FACEBOOK_NETWORK_ID
+
+# For Unity Ads:
+# unity3d.com, UNITY_GAME_ID, DIRECT
+
+# For AppLovin:
+# applovin.com, APPLOVIN_SDK_KEY, DIRECT
+
+# For IronSource:
+# ironsrc.com, IRONSOURCE_APP_KEY, DIRECT
+
+# For Chartboost:
+# chartboost.com, CHARTBOOST_APP_ID, DIRECT
+
+# For Vungle:
+# vungle.com, VUNGLE_APPLICATION_ID, DIRECT
+
+# For AdColony:
+# adcolony.com, ADC_APPLICATION_ID, DIRECT
+
+# For MoPub (Twitter):
+# mopub.com, MOPUB_PLACEMENT_ID, DIRECT
+
+# For Mintegral:
+# mintegral.com, MINTEGRAL_APP_ID, DIRECT
+
+# For Pangle:
+# bytedance.com, PANGLE_APP_ID, DIRECT
+
+# For Kuaishou (KS AdSDK):
+# ksadnn.com, KS_AD_SDK_KEY, DIRECT
+
+# For Tencent Ads:
+# gdt.qq.com, TENCENT_APP_ID, DIRECT
+
+# For Sigmob:
+# sigmob.com, SIGMOB_APP_ID, DIRECT
+
+# For Baidu:
+# baidu.com, BAIDU_APP_ID, DIRECT
+
+# For Huawei Ads:
+# huawei.com, HUAWEI_APP_ID, DIRECT
+
+# For OPPO:
+# oppo.com, OPPO_APP_ID, DIRECT
+
+# For vivo:
+# vivo.com, VIVO_APP_ID, DIRECT
+
+# For Xiaomi:
+# xiaomi.com, XIAOMI_APP_ID, DIRECT
+
+# For Samsung:
+# samsung.com, SAMSUNG_APP_ID, DIRECT
+
+# Note: Replace placeholder IDs with actual app IDs and publisher IDs
+# obtained from each advertising platform's developer console
